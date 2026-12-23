@@ -163,11 +163,11 @@ This repository is a fork of the **Chocolatey CLI**, the package manager for Win
 - Chocolatey documentation: <https://docs.chocolatey.org/en-us/>
 - Community package repository: <https://community.chocolatey.org>
 
-What this fork adds: the `material-choco/` and `design/` folders, two workflows under `.github/workflows` whose names start with `material-choco`, and a few files at the root (`AGENTS.md`, `CLOSEOUT_PROMPT.md`, this README). **No file of the Chocolatey CLI itself was changed.** The app runs the CLI as a separate program and reads its source only to generate the list of commands and options.
+What this fork adds: the `material-choco/` and `design/` folders, two workflows under `.github/workflows` whose names start with `material-choco`, and a few files at the root (`AGENTS.md`, `CLOSEOUT_PROMPT.md`, this README). **No source file of the Chocolatey CLI itself was changed;** `LICENSE` keeps the upstream text whole and adds this fork's terms below it. The app runs the CLI as a separate program and reads its source only to generate the list of commands and options.
 
 Material Choco is **not affiliated with or endorsed by Chocolatey Software, Inc.** "Chocolatey" is their trademark. The CLI that ships inside the app is built from this repository and not by Chocolatey Software, which is why the app passes `--allow-unofficial-build` to it. For the official, supported Chocolatey, use the upstream project.
 
-Licence: Apache-2.0, the same as upstream, for the fork's additions too. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Credits of the CLI are in [docs/legal/CREDITS.md](docs/legal/CREDITS.md).
+Licence: Apache-2.0, the same as upstream. The fork's additions also carry the additional terms at the end of [LICENSE](LICENSE), below the unchanged upstream text. See [LICENSE](LICENSE) and [NOTICE](NOTICE). Credits of the CLI are in [docs/legal/CREDITS.md](docs/legal/CREDITS.md).
 
 <details><summary>Building and testing the Chocolatey CLI itself (kept from the upstream README)</summary>
 
@@ -194,3 +194,14 @@ The original upstream README, with its badges, community links and full instruct
 Read [AGENTS.md](AGENTS.md). In short: do not change the CLI source under `src/` for app work; after a CLI option changes, run `node material-choco/scripts/gen-schema.mjs`; run `npm test` and `npm run test:e2e` in `material-choco/` before pushing and record the real results in `material-choco/HANDOFF.md`; update the roadmap, the handoff and the feature inventory in the same change as the work they describe. [CLOSEOUT_PROMPT.md](CLOSEOUT_PROMPT.md) holds a ready-to-paste prompt for continuing the work.
 
 </details>
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
+
+## Feature conditions
+
+Each feature the software ships is protected by its own condition in `LICENSE`. No one may modify,
+remove, disable or bypass a protected feature without written permission.
